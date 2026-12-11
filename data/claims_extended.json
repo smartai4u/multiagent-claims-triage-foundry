@@ -1,0 +1,12 @@
+[
+  {"claim_id": "C-2031", "policy_number": "POL-5521", "claim_type": "water_damage", "loss_date": "2026-08-15", "report_date": "2026-08-16", "claim_amount": 8500, "description": "Pipe burst in kitchen"},
+  {"claim_id": "C-2032", "policy_number": "POL-5521", "claim_type": "water_damage", "loss_date": "2026-02-10", "report_date": "2026-02-12", "claim_amount": 4200, "description": "Basement flooding"},
+  {"claim_id": "C-2033", "policy_number": "POL-9981", "claim_type": "theft", "loss_date": "2026-08-30", "report_date": "2026-08-30", "claim_amount": 25000, "description": "Jewelry theft, filed 3 days after policy start"},
+  {"claim_id": "C-2034", "policy_number": "POL-4410", "claim_type": "fire", "loss_date": "", "report_date": "2026-08-20", "claim_amount": 0, "description": "Missing loss date and amount - flag"},
+  {"claim_id": "C-2035", "policy_number": "POL-7702", "claim_type": "auto_collision", "loss_date": "2026-09-05", "report_date": "2026-09-06", "claim_amount": 3100, "description": "Rear-ended at traffic light, bumper and tail light damage"},
+  {"claim_id": "C-2036", "policy_number": "POL-7702", "claim_type": "auto_collision", "loss_date": "2026-09-20", "report_date": "2026-09-14", "claim_amount": 2800, "description": "Side mirror and door damage in parking lot"},
+  {"claim_id": "C-2037", "policy_number": "PL-88", "claim_type": "fire", "loss_date": "2026-07-01", "report_date": "2026-07-02", "claim_amount": 6000, "description": "Garage fire"},
+  {"claim_id": "C-2038", "policy_number": "POL-5521", "claim_type": "earthquake", "loss_date": "2026-06-11", "report_date": "2026-06-12", "claim_amount": 12000, "description": "Foundation cracks after tremor"},
+  {"claim_id": "C-2035", "policy_number": "POL-7702", "claim_type": "auto_collision", "loss_date": "2026-09-05", "report_date": "2026-09-07", "claim_amount": 3100, "description": "Duplicate submission of rear-end collision"},
+  {"claim_id": "C-2039", "policy_number": "POL-6603", "claim_type": "fire", "loss_date": "2026-04-02", "report_date": "2026-06-15", "claim_amount": 39500, "description": "Kitchen fire, reported late"}
+]

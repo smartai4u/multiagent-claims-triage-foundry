@@ -1,0 +1,6 @@
+[
+  {"claim_id": "C-3001", "policy_number": "POL-5521", "claim_type": "fire", "loss_date": "2026-13-45", "report_date": "2026-08-16", "claim_amount": "eight thousand", "description": "Bad date and non-numeric amount"},
+  "this row is not an object",
+  {"policy_number": "POL-9981", "claim_type": "theft", "loss_date": "2026-09-01", "report_date": "2026-09-02", "claim_amount": 900, "description": "Row with no claim_id"},
+  {"claim_id": "C-3002", "policy_number": "POL-5521", "claim_type": "water_damage", "loss_date": "2026-09-01", "report_date": "2026-09-02", "claim_amount": 1500, "description": "A perfectly fine claim inside a messy file"}
+]

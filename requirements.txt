@@ -1,0 +1,14 @@
+# Azure AI Foundry Agent Service (agents, threads, runs, tools)
+azure-ai-agents>=1.1.0
+# Foundry project client (connections, deployments, telemetry)
+azure-ai-projects>=1.0.0
+azure-identity>=1.17.0
+# Azure AI Search (knowledge index + long-term memory index)
+azure-search-documents>=11.6.0
+# Embeddings for the knowledge index (Azure OpenAI endpoint of the Foundry resource)
+openai>=1.40.0
+# Tracing: OpenTelemetry -> Application Insights (shown in the Foundry portal under Tracing)
+azure-monitor-opentelemetry>=1.6.0
+opentelemetry-sdk>=1.25.0
+python-dotenv>=1.0.0
+pytest>=8.0
